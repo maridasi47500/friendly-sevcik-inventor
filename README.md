@@ -9,3 +9,17 @@ hello
 - pression
 - -----
 - timbre (enregistrement)
+
+
+bach
+-
+
+- rythmt triolet (rythme)
+- oH M uH
+- upbow \downbow upbow (bowing style)
+- ------
+- vitesse
+- ----
+- pression
+- -----
+- timbre (enregistrement)
